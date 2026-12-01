@@ -3,7 +3,7 @@ Sistema Restaurante
 Integrantes
 
 - Gustavo Mateus Lauria da Silva
-  
+  Stefany Silva Santana
 
 Como rodar o sistema
 
